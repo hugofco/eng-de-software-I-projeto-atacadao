@@ -4,7 +4,7 @@ Protótipo funcional da **Plataforma de Gestão de Força de Trabalho para Ataca
 Implementa os requisitos de sistema **RS01 a RS18** do documento de especificação, em **Python + Django + PostgreSQL**
 com **renderização no servidor e sem JavaScript**, pensado para terminais de loja com hardware modesto.
 
-> **Status de verificação — leia antes de entregar.** O código e a suíte de testes (166 métodos de teste) foram escritos e
+> ** O código e a suíte de testes (166 métodos de teste) foram escritos e
 > conferidos por análise estática (compilação, linter, templates, rotas) e por execução isolada da lógica pura
 > (CPF, escala, frequência). **A suíte completa ainda não foi executada com Django instalado.** Rode `make test`
 > (ou `python manage.py test`) antes da apresentação e, se algo falhar, abra uma issue/corrija. Depois, apague este aviso.
